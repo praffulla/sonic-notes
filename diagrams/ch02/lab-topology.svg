@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="13">
+
+  <!-- Background -->
+  <rect width="760" height="400" rx="12" fill="#f8fafc"/>
+
+  <!-- Host box -->
+  <rect x="20" y="20" width="720" height="360" rx="10" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6,3"/>
+  <text x="40" y="46" fill="#64748b" font-size="12" font-family="ui-sans-serif,sans-serif">Linux host (eridu-vm)</text>
+
+  <!-- sonic-vs container box -->
+  <rect x="400" y="60" width="316" height="300" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="420" y="84" fill="#1d4ed8" font-size="12" font-weight="bold" font-family="ui-sans-serif,sans-serif">sonic-vs container</text>
+
+  <!-- Host-side interfaces box -->
+  <rect x="44" y="60" width="180" height="300" rx="8" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="64" y="84" fill="#15803d" font-size="12" font-weight="bold" font-family="ui-sans-serif,sans-serif">host side</text>
+
+  <!-- Host interfaces -->
+  <rect x="64" y="110" width="140" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="134" y="133" fill="#15803d" text-anchor="middle" font-weight="bold">lab-eth0</text>
+
+  <rect x="64" y="220" width="140" height="36" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1"/>
+  <text x="134" y="243" fill="#15803d" text-anchor="middle" font-weight="bold">lab-eth1</text>
+
+  <!-- SONiC-side veth interfaces -->
+  <rect x="416" y="110" width="140" height="36" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+  <text x="486" y="133" fill="#1d4ed8" text-anchor="middle" font-weight="bold">lab-vs0</text>
+
+  <rect x="416" y="220" width="140" height="36" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+  <text x="486" y="243" fill="#1d4ed8" text-anchor="middle" font-weight="bold">lab-vs1</text>
+
+  <!-- Ethernet port labels -->
+  <text x="486" y="162" fill="#6b7280" text-anchor="middle" font-size="11">Ethernet0</text>
+  <text x="486" y="272" fill="#6b7280" text-anchor="middle" font-size="11">Ethernet4</text>
+
+  <!-- Veth cables -->
+  <!-- Cable 0 -->
+  <line x1="204" y1="128" x2="300" y2="128" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="300" y1="104" x2="300" y2="152" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="300" y1="104" x2="416" y2="104" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="416" y1="104" x2="416" y2="128" stroke="#64748b" stroke-width="2.5"/>
+  <text x="310" y="98" fill="#475569" font-size="11" font-family="ui-sans-serif,sans-serif">veth pair</text>
+
+  <!-- Cable 1 -->
+  <line x1="204" y1="238" x2="300" y2="238" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="300" y1="214" x2="300" y2="262" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="300" y1="262" x2="416" y2="262" stroke="#64748b" stroke-width="2.5"/>
+  <line x1="416" y1="238" x2="416" y2="262" stroke="#64748b" stroke-width="2.5"/>
+  <text x="310" y="210" fill="#475569" font-size="11" font-family="ui-sans-serif,sans-serif">veth pair</text>
+
+  <!-- SONiC services stack -->
+  <rect x="572" y="100" width="124" height="240" rx="6" fill="white" stroke="#93c5fd" stroke-width="1"/>
+  <text x="634" y="118" fill="#1e40af" text-anchor="middle" font-size="11" font-weight="bold" font-family="ui-sans-serif,sans-serif">supervisord</text>
+  <line x1="572" y1="124" x2="696" y2="124" stroke="#bfdbfe" stroke-width="1"/>
+
+  <!-- Service list -->
+  <text x="584" y="143" fill="#374151" font-size="11">redis-server</text>
+  <text x="584" y="161" fill="#374151" font-size="11">orchagent</text>
+  <text x="584" y="179" fill="#374151" font-size="11">syncd</text>
+  <text x="584" y="197" fill="#374151" font-size="11">portsyncd</text>
+  <text x="584" y="215" fill="#374151" font-size="11">bgpd</text>
+  <text x="584" y="233" fill="#374151" font-size="11">lldpd</text>
+  <text x="584" y="251" fill="#374151" font-size="11">rsyslogd</text>
+  <text x="584" y="269" fill="#374151" font-size="11">…</text>
+
+  <!-- Arrow from veth to services -->
+  <line x1="556" y1="210" x2="572" y2="210" stroke="#93c5fd" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Arrow marker -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#93c5fd"/>
+    </marker>
+  </defs>
+
+  <!-- Legend -->
+  <text x="44" y="385" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,sans-serif">lab-eth* — host side, used for injecting test traffic</text>
+  <text x="400" y="385" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,sans-serif">lab-vs* — SONiC side, seen as Ethernet ports</text>
+
+</svg>
