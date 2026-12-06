@@ -110,7 +110,7 @@ Status: ✅ drafted · 📝 notes only · ⬜ not started
     - 1.4.2 The boot path: from power-on to a running switch
     - 1.4.3 Who restarts what when something fails
     - 1.4.4 Seeing it on a real switch
-- ⬜ Chapter 2 — Installing SONiC & the SONiC-VPP lab
+- ✅ **[Chapter 2 — Setting Up the Lab: sonic-vs](book/part1/ch02-lab-setup.md)**
 - ⬜ Chapter 3 — Container & subsystem topology
 - ⬜ Chapter 4 — The SONiC build system
 
