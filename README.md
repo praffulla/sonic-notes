@@ -111,6 +111,11 @@ Status: ✅ drafted · 📝 notes only · ⬜ not started
     - 1.4.3 Who restarts what when something fails
     - 1.4.4 Seeing it on a real switch
 - ✅ **[Chapter 2 — Setting Up the Lab: sonic-vs](book/part1/ch02-lab-setup.md)**
+  - 2.1 Why sonic-vs
+  - 2.2 What you need
+  - 2.3 Loading the SONiC image
+  - 2.4 Building the lab topology
+  - 2.5 Starting SONiC and verifying the services
 - ⬜ Chapter 3 — Container & subsystem topology
 - ⬜ Chapter 4 — The SONiC build system
 
